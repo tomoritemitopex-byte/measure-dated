@@ -1,0 +1,5 @@
+[project]
+name = "measure-dated"
+version = "0.1.0"
+description = "Blocks whose birth time is the measurement's completion time"
+requires-python = ">=3.10"
